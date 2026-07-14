@@ -1,0 +1,7 @@
+.clj-kondo/*
+.lsp/*
+.cpcache/*
+docs/notebooks/data/*
+*.txt
+*.csv
+notebooks/data/*
