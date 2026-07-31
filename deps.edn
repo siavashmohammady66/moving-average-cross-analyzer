@@ -1,2 +1,8 @@
-{:deps {org.scicloj/noj {:mvn/version "2-beta24"}}
- :paths ["notebooks"]}
+{:deps {org.scicloj/noj {:mvn/version "2-beta24"}
+        org.scicloj/plotje {:mvn/version "0.5.0"}
+        datalevin/datalevin {:mvn/version "1.0.0"}
+        com.taoensso/nippy {:mvn/version "3.6.0"}}
+ :paths ["notebooks"]
+ :aliases {:jvm-base
+           {:jvm-opts ["--add-opens=java.base/java.nio=ALL-UNNAMED"
+                       "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED"]}}}

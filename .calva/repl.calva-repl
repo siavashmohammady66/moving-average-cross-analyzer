@@ -1,0 +1,91 @@
+(when-let [requires (resolve 'clojure.main/repl-requires)] (clojure.core/apply clojure.core/require @requires))
+clj꞉user꞉> 
+(when-let [requires (resolve 'clojure.main/repl-requires)] (clojure.core/apply clojure.core/require @requires))
+clj꞉user꞉> 
+(:require
+    [scicloj.clay.v2.api :as clay])
+; Syntax error (ClassNotFoundException) compiling at (notebooks/repl.clj:2:3).
+; scicloj.clay.v2.api
+clj꞉repl꞉> 
+(when-let [requires (resolve 'clojure.main/repl-requires)] (clojure.core/apply clojure.core/require @requires))
+clj꞉user꞉> 
+(ns repl
+  (:require
+    [scicloj.clay.v2.api :as clay]))
+clj꞉repl꞉> 
+(clay/make! {:source-path "notebooks/year.clj"})
+clj꞉repl꞉> 
+(when-let [requires (resolve 'clojure.main/repl-requires)] (clojure.core/apply clojure.core/require @requires))
+clj꞉user꞉> 
+(ns repl
+  (:require
+    [scicloj.clay.v2.api :as clay]))
+clj꞉repl꞉> 
+(clay/make! {:source-path "notebooks/tripple.clj"})
+clj꞉repl꞉> 
+(clay/make! {:source-path "notebooks/plotje.clj"})
+; Execution error at demo/eval46486$loading (demo.clj:1).
+; namespace 'tablecloth.api' not found
+clj꞉repl꞉> 
+(when-let [requires (resolve 'clojure.main/repl-requires)] (clojure.core/apply clojure.core/require @requires))
+clj꞉user꞉> 
+(ns repl
+  (:require
+    [scicloj.clay.v2.api :as clay]))
+clj꞉repl꞉> 
+(clay/make! {:source-path "notebooks/plotje.clj"})
+(clay/make! {:source-path "notebooks/tripple.clj"})
+clj꞉repl꞉> 
+(when-let [requires (resolve 'clojure.main/repl-requires)] (clojure.core/apply clojure.core/require @requires))
+clj꞉user꞉> 
+(ns repl
+  (:require
+    [scicloj.clay.v2.api :as clay]))
+clj꞉repl꞉> 
+(clay/make! {:source-path "notebooks/tripple.clj"})
+clj꞉repl꞉> 
+(d/transact conn monthly-profit-summary-with-id)
+; Syntax error compiling at (notebooks/querying.clj:7:3).
+; No such namespace: d
+clj꞉querying꞉> 
+(d/transact! conn monthly-profit-summary-with-id)
+; Syntax error compiling at (notebooks/querying.clj:7:3).
+; No such namespace: d
+clj꞉querying꞉> 
+(ns querying 
+  (:require
+    [tripple :refer [conn
+                     monthly-profit-summary-with-id]]
+    [datalevin.core :as d]))
+clj꞉querying꞉> 
+(d/transact! conn monthly-profit-summary-with-id)
+clj꞉querying꞉> 
+(d/q '[:find ?slow ?fast ?month ?total_profit ?trades_count
+         :where
+         [?e :trade/slow ?slow]
+         [?e :trade/fast ?fast]
+         [?e :trade/month ?month]
+         [?e :trade/total_profit ?total_profit]
+         [?e :trade/trades_count ?trades_count]]
+       @conn)
+clj꞉querying꞉> 
+(d/q '[:find ?slow ?fast (sum ?profit) (avg ?profit) (count ?e)
+       :where
+       [?e :trade/slow ?slow]
+       [?e :trade/fast ?fast]
+       [?e :trade/total_profit ?profit]]
+     @conn)
+clj꞉querying꞉> 
+(clay/make! {:source-path "notebooks/plotje.clj"})
+clj꞉repl꞉> 
+(clay/make! {:source-path "notebooks/plotje.clj"})
+clj꞉repl꞉> 
+(d/q '[:find ?slow ?fast ?month ?total_profit ?trades_count
+         :where
+         [?e :trade/slow ?slow]
+         [?e :trade/fast ?fast]
+         [?e :trade/month ?month]
+         [?e :trade/total_profit ?total_profit]
+         [?e :trade/trades_count ?trades_count]]
+       @conn)
+clj꞉querying꞉> 
